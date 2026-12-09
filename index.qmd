@@ -1,0 +1,21 @@
+---
+title: "Mr. Brandon Crisel<br>(he/him/his)"
+subtitle: "BS: Math (2006)<br>MS: Math and Statics (2008)<br>MS: Industrial Engineering (2021)"
+image: bcrisel.jpg
+about:
+  template: trestles
+  links:
+    - text: "{{< iconify pajamas profile width=50px height=50px >}}"
+      href: https://engineering.uark.edu/industrial-engineering/faculty/uid/bcrisel/name/Brandon+L+Crisel/
+    - text: "{{< iconify iconoir linkedin width=50px height=50px >}}"
+      href: https://www.linkedin.com/in/brandon-crisel-43ab7552/
+---
+
+### About Me
+
+#### Mr. Crisel is an Advanced Instructor and Undergraduate Advisor in the Department of Industrial Engineering at the University of Arkansas - Fayetteville.  He joined the department in July 2022. He advises half of all undergraduate IE students and teaches predominantly sophomore classes, including Statistics for IE 1 and Computing Methods for IE 1 and 2. His initial engineering research focused on systems reliability, but his continued research has been in improving educational methods and practices, particularly in the STEM fields.  
+
+#### He holds an ACUE Certificate for Effective College Teaching and is responsible for the Biggadike ePortfolio Project, which enhances students' skill visibility and career preparedness. Mr. Crisel has received multiple awards for teaching and service, including the inaugural Dean’s Non-Tenure Track Teaching Award, the Departmental Award for Teaching from FEP, and the Department Award for Service to Students from IE.
+
+#### Mr. Crisel is a member of the American Society for Engineering Education, the Institute of Industrial and Systems Engineers, and Alpha Tau Omega. He is also an active FIRST volunteer.
+ 
