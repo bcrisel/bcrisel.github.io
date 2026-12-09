@@ -1,36 +1,54 @@
 ---
 title: "Teaching & Advising"
-description: "Industrial engineering courses and undergraduate advising at the University of Arkansas."
+description: "Computing and statistics courses, undergraduate advising, and teaching and mentoring practices at the University of Arkansas."
 toc: true
 ---
 
-I teach sophomore industrial engineering at the University of Arkansas, where I also advise undergraduates. My courses focus on computing and statistics, two tools students will use throughout their engineering education.
+I teach sophomore industrial engineering at the University of Arkansas and advise students as they move through the major. My courses ask students to use computing and statistics to make decisions they can explain to someone else. In advising, we look at how course sequences, experiences outside class, and career interests fit together.
 
 ## Teaching philosophy {#teaching-philosophy}
 
-I want students to develop the independence to solve problems without a worked example in front of them. That takes high expectations and support students can use as they build confidence. Across computing and statistics, I ask students to frame a question, choose a method, check the result, and explain what it means. Each step gives students a way to see what they understand and decide where they need help.
+I ask students to do difficult work and give them several ways to practice, get feedback, and ask for help. I discussed how those responsibilities fit together in my November 2026 Wally Cordes Chair lecture, *Raise the Bar. Build the Bridge. Care Enough to Challenge.* [University of Arkansas lecture recap](https://news.uark.edu/articles/83313/brandon-crisel-named-november-2026-cordes-chair)
 
-In my November 2026 Wally Cordes Chair lecture, *Raise the Bar. Build the Bridge. Care Enough to Challenge.*, I discussed how course design and relationships with students can make rigor and support work together. [University of Arkansas lecture recap](https://news.uark.edu/articles/83313/brandon-crisel-named-november-2026-cordes-chair)
+:::: {.portfolio-grid}
+::: {.portfolio-card}
+**[Teaching philosophy](philosophy.qmd)**
+
+Low-stakes practice, daily reflection, and open-ended assignments.
+:::
+
+::: {.portfolio-card}
+**[Mentoring & student support](mentoring.qmd)**
+
+Peer learning, advising transitions, and developing teaching assistants.
+:::
+
+::: {.portfolio-card}
+**[Teaching innovation](innovation.qmd)**
+
+Course redesigns and responsible AI use in engineering instruction.
+:::
+::::
 
 ## Courses
 
 ### Computing Methods for Industrial Engineers I
 
-**INEG 22104** introduces object-oriented programming through industrial engineering problems. Students practice breaking a problem into smaller parts, representing it in code, and using files and data to test their approach.
+**INEG 22104** introduces object-oriented programming through industrial engineering problems. Students practice breaking a problem into smaller parts, representing it in code, and using files and data to test their approach. I helped redesign the class around four weekly meetings, with new demonstrations and shorter programming tasks that build toward larger assignments.
 
 ### Computing Methods for Industrial Engineers II
 
-**INEG 22203** builds on that foundation with data structures, algorithms, and software libraries. Class activities include using Java to analyze data, formulate a scheduling problem, and build interfaces that make analytical tools easier to use. The course is also the setting for my [responsible AI use pilot](projects.qmd#responsible-ai-use-in-computing-methods).
+**INEG 22203** builds on that foundation with data structures, algorithms, and software libraries. Students use Java to analyze data, formulate a scheduling problem, and build interfaces for analytical tools. In the final project, teams develop an application for an engineering problem they choose. They work with me to set scope and milestones, then implement and present their solution. The course is also the setting for my [responsible AI use pilot](projects.qmd#responsible-ai-use-in-computing-methods).
 
 ### Statistics for Industrial Engineers I
 
-**INEG 23104** develops the statistical tools students use to draw conclusions from engineering data. Topics include estimation, hypothesis testing, regression, and designed experiments. Students practice interpreting results in the context of a decision, including what uncertainty remains.
+**INEG 23104** develops statistical tools for drawing conclusions from engineering data. Topics include estimation, hypothesis testing, regression, and designed experiments. In weekly drills, guided demonstrations and practice in R help students build the computing skills they need for analysis and visualization. In the honors section (**INEG 231H4**), students propose an applied investigation and meet with me to refine its scope, analysis, and final presentation.
 
 See the [University of Arkansas catalog](https://catalog.uark.edu/undergraduatecatalog/coursesofinstruction/ineg/) for official course descriptions and prerequisites.
 
 ## Undergraduate advising
 
-Good advising starts with the decisions a student needs to make. I help industrial engineering undergraduates plan course sequences, understand degree requirements, and think through how academic choices fit their goals. For an advising conversation, bring a draft schedule, any prerequisites or sequencing questions, and the decisions you want to leave with.
+I help undergraduates plan course sequences, understand degree requirements, and weigh opportunities such as internships, research, and electives. For an advising conversation, bring a draft schedule, any questions about prerequisites or sequencing, and the decisions you want to make. I also work with first-year engineering and Engineering One-Stop colleagues to help students see what changes when they enter the major. [How I support the transition into the major](mentoring.qmd#the-transition-into-industrial-engineering)
 
 - [Industrial Engineering degree requirements](https://catalog.uark.edu/undergraduatecatalog/collegesandschools/collegeofengineering/industrialengineeringineg/)
 - [Engineering One-Stop student support](https://engineering.uark.edu/student-experience/engineering-one-stop/)
@@ -38,4 +56,4 @@ Good advising starts with the decisions a student needs to make. I help industri
 
 ## First-year engineering
 
-Before joining Industrial Engineering, I taught mathematics and first-year engineering. My introductory engineering courses included electronics, robotics, and structures. I also developed a computing theme for the First-Year Engineering Program. That work gave me experience teaching students who arrive with very different levels of confidence in math and programming. [First-Year Engineering Experience paper and author biography](https://peer.asee.org/preparing-engineering-students-for-the-fall-semester-through-a-summer-math-bridge-program)
+Before joining Industrial Engineering, I taught mathematics and first-year engineering. I developed a computing theme with robot labs that gave students a visible way to test their first programs, helped redesign the electronics theme, and co-developed a course that used hands-on labs to reinforce foundational mathematics. I also worked with colleagues to study an early mathematics program for incoming engineering students. [First-Year Engineering Experience paper and author biography](https://peer.asee.org/38400)

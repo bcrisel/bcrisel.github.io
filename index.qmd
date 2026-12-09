@@ -18,11 +18,11 @@ page-layout: full
 
 [Advanced Instructor & Undergraduate Advisor]{.hero-role}
 
-I teach statistics and computing to industrial engineering students. In the classroom and in advising, I help students make sense of their results, explain their decisions, and show what they can do with what they’ve learned.
+I teach statistics and computing in industrial engineering. I help students work through problems with incomplete information, defend their decisions, and recognize what they can already do. I came to this work through mathematics and first-year engineering, where I saw how much it matters to have someone you can ask for help early on.
 
 ::: {.hero-actions}
-[Teaching & advising](teaching.qmd){.portfolio-button .portfolio-button-primary}
-[View CV](CV.qmd){.portfolio-button}
+[Explore my teaching](#teaching-portfolio){.portfolio-button .portfolio-button-primary}
+[My background](about.qmd){.portfolio-button}
 :::
 :::
 
@@ -35,27 +35,61 @@ I teach statistics and computing to industrial engineering students. In the clas
 :::
 :::
 
+::: {.portfolio-section}
+## Teaching portfolio {#teaching-portfolio}
+
+::: {.portfolio-directory}
+::: {.portfolio-directory-item}
+### [Teaching & advising](teaching.qmd)
+
+The computing and statistics courses I teach, how they fit into the industrial engineering degree, and how to prepare for an advising meeting.
+:::
+
+::: {.portfolio-directory-item}
+### [Teaching philosophy](philosophy.qmd)
+
+How I set high expectations and help students build the confidence to tackle unfamiliar problems, drawing on my 2026 Cordes Chair lecture.
+:::
+
+::: {.portfolio-directory-item}
+### [Classroom innovation](innovation.qmd)
+
+How I use active learning, feedback, and open-ended assignments to make students’ reasoning visible.
+:::
+
+::: {.portfolio-directory-item}
+### [Mentoring & student support](mentoring.qmd)
+
+How I develop teaching assistants, make help easier to reach, and mentor students through research and professional decisions.
+:::
+:::
+:::
+
 ::: {.portfolio-highlights}
 ## Selected work
 
 ::: {.highlight-grid}
-::: {.highlight-card}
+::: {.highlight-card .highlight-featured}
 ### [Biggadike ePortfolio Project](projects.qmd#biggadike-eportfolio-project)
 
-Learning modules and assignments that help engineering students collect work samples and explain their skills to employers.
-:::
+My collaborators and I developed assignments and self-paced modules that help engineering students choose work samples, explain what they contributed, and show how their skills develop over time.
 
-::: {.highlight-card}
-### [Rigor and support in teaching](teaching.qmd#teaching-philosophy)
-
-My 2026 Wally Cordes Chair talk explored how course design and relationships can help students meet high expectations.
+[Read the implementation study](https://peer.asee.org/enhancing-career-development-for-engineering-students-through-e-portfolio-curriculum-implementation)
 :::
 
 ::: {.highlight-card}
 ### [Responsible AI use](projects.qmd#responsible-ai-use-in-computing-methods)
 
-A planned Computing Methods II pilot on evaluating AI-generated work and documenting how AI was used.
+A spring 2027 Computing Methods II pilot on checking AI-generated work and documenting its use.
+:::
+
+::: {.highlight-card}
+### [Summer math bridge](projects.qmd#summer-math-bridge)
+
+Research on how an accelerated summer math course supported incoming engineering students’ transition into college coursework.
 :::
 :::
+
+[Browse all projects](projects.qmd){.portfolio-section-link}
 :::
 :::

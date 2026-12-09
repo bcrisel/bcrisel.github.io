@@ -3,30 +3,47 @@ project:
   output-dir: docs
   render:
     - index.qmd
-    - teaching.qmd
-    - projects.qmd
     - about.qmd
+    - teaching.qmd
+    - philosophy.qmd
+    - innovation.qmd
+    - mentoring.qmd
+    - projects.qmd
     - CV.qmd
 
 website:
   title: Brandon Crisel
-  description: Teaching, advising, and engineering education projects by Brandon Crisel at the University of Arkansas.
+  description: Brandon Crisel’s portfolio of teaching, classroom innovation, mentoring, and engineering education at the University of Arkansas.
   site-url: https://bcrisel.github.io
   open-graph: true
+  page-navigation: true
+  back-to-top-navigation: true
   navbar:
     background: "#fffefa"
     foreground: "#222326"
     right:
       - href: index.qmd
         text: Home
-      - href: teaching.qmd
-        text: Teaching
-      - href: projects.qmd
-        text: Projects
       - href: about.qmd
         text: About
+      - sidebar:teaching
+      - href: projects.qmd
+        text: Projects
       - href: CV.qmd
         text: CV
+  sidebar:
+    - id: teaching
+      title: Teaching
+      style: floating
+      contents:
+        - href: teaching.qmd
+          text: Teaching & Advising
+        - href: philosophy.qmd
+          text: Teaching Philosophy
+        - href: innovation.qmd
+          text: Classroom Innovation
+        - href: mentoring.qmd
+          text: Mentoring & Student Support
   page-footer:
     left: Brandon Crisel · University of Arkansas
     right: "[Email](mailto:bcrisel@uark.edu) · [Faculty directory](https://directory.uark.edu/people/bcrisel) · [LinkedIn](https://www.linkedin.com/in/brandon-crisel-43ab7552/)"
@@ -35,6 +52,8 @@ format:
   html:
     theme: cosmo
     css: styles.css
+    include-after-body: mobile-contents.html
+    toc-depth: 3
     grid:
       body-width: 760px
       margin-width: 240px

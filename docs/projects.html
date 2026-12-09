@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Engineering education projects on student portfolios, responsible AI use, and the transition to college mathematics.">
+<meta name="description" content="Engineering education projects on student portfolios, responsible AI, and the transition into engineering.">
 
 <title>Brandon Crisel - Projects</title>
 <style>
@@ -71,7 +71,7 @@ ul.task-list li input[type="checkbox"] {
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="Brandon Crisel - Projects">
-<meta property="og:description" content="Engineering education projects on student portfolios, responsible AI use, and the transition to college mathematics.">
+<meta property="og:description" content="Engineering education projects on student portfolios, responsible AI, and the transition into engineering.">
 <meta property="og:site_name" content="Brandon Crisel">
 </head>
 
@@ -97,16 +97,35 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./teaching.html"> 
-<span class="menu-text">Teaching</span></a>
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About</span></a>
   </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-teaching" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Teaching</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-teaching">    
+        <li>
+    <a class="dropdown-item" href="./teaching.html">
+ <span class="dropdown-text">Teaching &amp; Advising</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./philosophy.html">
+ <span class="dropdown-text">Teaching Philosophy</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./innovation.html">
+ <span class="dropdown-text">Classroom Innovation</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./mentoring.html">
+ <span class="dropdown-text">Mentoring &amp; Student Support</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link active" href="./projects.html" aria-current="page"> 
 <span class="menu-text">Projects</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./CV.html"> 
@@ -127,10 +146,11 @@ ul.task-list li input[type="checkbox"] {
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
-  <ul>
+  <ul class="collapse">
   <li><a href="#biggadike-eportfolio-project" id="toc-biggadike-eportfolio-project" class="nav-link active" data-scroll-target="#biggadike-eportfolio-project">Biggadike ePortfolio Project</a></li>
   <li><a href="#responsible-ai-use-in-computing-methods" id="toc-responsible-ai-use-in-computing-methods" class="nav-link" data-scroll-target="#responsible-ai-use-in-computing-methods">Responsible AI use in Computing Methods II</a></li>
   <li><a href="#summer-math-bridge" id="toc-summer-math-bridge" class="nav-link" data-scroll-target="#summer-math-bridge">Summer math bridge program</a></li>
+  <li><a href="#first-year-engineering-attitudes" id="toc-first-year-engineering-attitudes" class="nav-link" data-scroll-target="#first-year-engineering-attitudes">How students experience their first year</a></li>
   </ul>
 </nav>
     </div>
@@ -144,7 +164,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Engineering education projects on student portfolios, responsible AI use, and the transition to college mathematics.
+    Engineering education projects on student portfolios, responsible AI, and the transition into engineering.
   </div>
 </div>
 
@@ -161,27 +181,97 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p>My education projects ask how we can help students get started in engineering, show what they know, and carry that knowledge into their next course or job. The work ranges from a summer math bridge program to classroom assessments that ask students to explain their own computing decisions.</p>
 <section id="biggadike-eportfolio-project" class="level2">
 <h2 class="anchored" data-anchor-id="biggadike-eportfolio-project">Biggadike ePortfolio Project</h2>
-<p>Engineering students finish plenty of work worth sharing. The challenge is giving them a way to save it, explain their contribution, and show how their skills grow across courses. With support from an inaugural Biggadike Innovation Grant, I worked with Alyssa Ball and Jacob Holmes to develop a portfolio curriculum that could fit into existing engineering courses. <a href="https://news.uark.edu/articles/66776/empowering-engineering-students-the-impact-of-eportfolios-and-the-biggadike-innovation-grant">University of Arkansas project profile</a></p>
-<p>We evaluated tools and chose Quarto because students could build and maintain a site without paying for a platform or relying on continued university access. We built self-paced modules and assignments to help students get started, document their work, and personalize their sites. Alyssa and I later reported on two semesters of implementation and how feedback informed revisions to the materials. <a href="https://peer.asee.org/49341">2024 ASEE Midwest paper</a></p>
-<ul>
-<li><a href="https://peer.asee.org/developing-and-implementing-eportfolio-coursework-to-leverage-engineering-students-skillsets-for-improved-career-development.pdf">2023 ASEE Midwest conference paper on curriculum design</a></li>
-<li><a href="https://news.uark.edu/articles/62975/college-of-engineering-awards-inaugural-group-of-grants-in-its-big-program">University of Arkansas announcement of the inaugural grants</a></li>
-</ul>
+<p>Engineering students finish plenty of work worth sharing, starting well before capstone. We wanted students to have a place to save that work, explain their own contribution, and show how their skills grow across courses. With an inaugural Biggadike Innovation Grant, I worked with Alyssa Ball and Jacob Holmes to develop a portfolio curriculum that could fit into existing engineering courses. <a href="https://news.uark.edu/articles/66776/empowering-engineering-students-the-impact-of-eportfolios-and-the-biggadike-innovation-grant">University of Arkansas project profile</a></p>
+<div class="portfolio-grid">
+<section id="choose-a-platform" class="level3 portfolio-card">
+<h3 class="anchored" data-anchor-id="choose-a-platform">Choose a platform</h3>
+<p>We chose Quarto after evaluating several tools for cost, ease of use, and access after graduation. We built self-paced modules to help students create a site, choose work to share, and explain what they did.</p>
+</section>
+<section id="test-it-in-class" class="level3 portfolio-card">
+<h3 class="anchored" data-anchor-id="test-it-in-class">Test it in class</h3>
+<p>We started in introductory industrial engineering and a first-year honors engineering section in fall 2023. An introductory project in data visualization gave students something concrete to add.</p>
+</section>
+<section id="refine-the-materials" class="level3 portfolio-card">
+<h3 class="anchored" data-anchor-id="refine-the-materials">Refine the materials</h3>
+<p>When students encountered markup errors or struggled to embed documents, we revised the troubleshooting guidance. We used the updated materials in spring 2024.</p>
+</section>
+</div>
+<p>Looking at the work students chose helped us identify good candidates for public portfolios. Open-ended projects, such as the Computing Methods II final project, give students room to choose their own data or topic and explain the engineering decisions that make the work theirs. <a href="https://peer.asee.org/developing-and-implementing-eportfolio-coursework-to-leverage-engineering-students-skillsets-for-improved-career-development.pdf">2023 ASEE Midwest paper on curriculum design</a> · <a href="https://peer.asee.org/enhancing-career-development-for-engineering-students-through-e-portfolio-curriculum-implementation">2024 ASEE Midwest paper on implementation</a> · <a href="./mentoring.html">Mentoring undergraduate researchers</a></p>
 </section>
 <section id="responsible-ai-use-in-computing-methods" class="level2">
 <h2 class="anchored" data-anchor-id="responsible-ai-use-in-computing-methods">Responsible AI use in Computing Methods II</h2>
-<p>I was selected for the College of Engineering’s AI Teaching Fellows Pilot to bring responsible AI use into Computing Methods for Industrial Engineers II in spring 2027. The college-wide pilot emphasizes checking AI-generated results, documenting AI use, and exercising engineering judgment. Fellows will collect evidence on student learning and AI literacy to inform their next iterations. <a href="https://news.uark.edu/articles/83278/engineering-faculty-put-ai-to-the-test-in-the-classroom">University of Arkansas announcement</a></p>
+<p><strong>AI Teaching Fellows Pilot · Spring 2027</strong></p>
+<p>A working program tells me that a solution was produced. To understand what a student can do independently, I also need to see whether they can organize a computational problem and explain the decisions in their own work. I joined the College of Engineering’s AI Teaching Fellows Pilot to test a way of assessing both. It builds on my existing practice of asking students to verify and document AI assistance. <a href="https://news.uark.edu/articles/83278/engineering-faculty-put-ai-to-the-test-in-the-classroom">AI Teaching Fellows announcement</a> · <a href="./innovation.html#responsible-ai-in-practice">Current classroom AI practice</a></p>
+<div class="portfolio-grid">
+<section id="a-shared-engineering-scenario" class="level3 portfolio-card">
+<h3 class="anchored" data-anchor-id="a-shared-engineering-scenario">A shared engineering scenario</h3>
+<p>Students will identify the data, tools, and sequence of steps a problem requires. I’ll ask them to explain why the approach they propose fits.</p>
+</section>
+<section id="questions-about-the-students-work" class="level3 portfolio-card">
+<h3 class="anchored" data-anchor-id="questions-about-the-students-work">Questions about the student’s work</h3>
+<p>Students will explain choices in their assignments, such as how they organized data or what would happen if an assumption changed. I’ll use instructor-directed AI to draft questions and review them for accuracy, coverage, and comparable difficulty.</p>
+</section>
+</div>
+<p>I plan to look across assignment performance, AI-use documentation, assessment responses, and student reflections. I want to understand where those sources of evidence tell the same story and where they reveal a gap worth addressing. I also plan to share the assessment framework with colleagues who teach courses built around models, designs, analyses, or other complex work.</p>
 </section>
 <section id="summer-math-bridge" class="level2">
 <h2 class="anchored" data-anchor-id="summer-math-bridge">Summer math bridge program</h2>
-<p>With Aysa Galbraith, Leslie Bartsch Massey, and Heath Schluterman, I studied an accelerated summer math program for incoming engineering students. The program gave students early practice with college mathematics and an opportunity to revisit their fall placement. Our 2021 paper describes the program and examines how participants subsequently fared in mathematics and continued in engineering. <a href="https://peer.asee.org/preparing-engineering-students-for-the-fall-semester-through-a-summer-math-bridge-program">First-Year Engineering Experience paper</a></p>
+<p>Students who start engineering below Calculus I face an early decision about how to build their math skills and keep their degree plan moving. In summer 2019, the First-Year Engineering Program and College of Engineering offered a free, week-long Engineering Math Acceleration Program.</p>
+<div class="portfolio-callout">
+<p><strong>What students could do in a week</strong></p>
+<p>Practice math with ALEKS, meet classmates and get to know campus resources, and reassess their math placement before fall classes.</p>
+</div>
+<p>I worked with Aysa Galbraith, Leslie Bartsch Massey, and Heath Schluterman to study the 2019 cohort. We tracked changes during the program and compared fall math performance and retention with other students in the first-year cohort.</p>
+<div class="portfolio-grid">
+<div class="portfolio-card">
+<p><span class="portfolio-measure">45</span></p>
+<p>Incoming engineering students participated in the bridge program.</p>
+</div>
+<div class="portfolio-card">
+<p><span class="portfolio-measure">14.8 points</span></p>
+<p>Average gain on the ALEKS placement assessment among the 43 participants with paired scores.</p>
+</div>
+<div class="portfolio-card">
+<p><span class="portfolio-measure">23%</span></p>
+<p>Share of participants with final scores who qualified for a higher placement than their ACT or SAT math score indicated.</p>
+</div>
+</div>
+<p>Participants passed their first fall math course at higher rates overall, though students who moved into calculus still faced a difficult first semester. The study followed one small, nonrandomized group, and pandemic disruptions complicated the longer-term comparisons. <a href="https://peer.asee.org/preparing-engineering-students-for-the-fall-semester-through-a-summer-math-bridge-program">2021 First-Year Engineering Experience paper</a></p>
+</section>
+<section id="first-year-engineering-attitudes" class="level2">
+<h2 class="anchored" data-anchor-id="first-year-engineering-attitudes">How students experience their first year</h2>
+<p>In a related study, I worked with colleagues to examine how students’ views of engineering changed over their first semester. We used surveys at the start of fall and spring semesters and looked at students entering with different levels of mathematics preparation. We found changes in how students viewed engineering and their interest in campus involvement. The study helped us think about what first-year support should address alongside academic preparation. <a href="https://peer.asee.org/an-analysis-of-freshman-engineering-student-attitudes">2018 First-Year Engineering Experience paper</a> · <a href="./CV.html">More publications</a></p>
 
 
 </section>
 
-</main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const title = document.querySelector('#title-block-header');
+  const contents = document.querySelector('#TOC > ul');
+  if (!title || !contents) return;
+
+  const details = document.createElement('details');
+  details.className = 'portfolio-mobile-contents';
+  const summary = document.createElement('summary');
+  summary.textContent = 'On this page';
+  const links = contents.cloneNode(true);
+  for (const link of links.querySelectorAll('a')) {
+    link.removeAttribute('id');
+    link.removeAttribute('class');
+    link.removeAttribute('data-scroll-target');
+  }
+  links.addEventListener('click', (event) => {
+    if (event.target.closest('a')) details.open = false;
+  });
+  details.append(summary, links);
+  title.after(details);
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {

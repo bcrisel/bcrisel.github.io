@@ -1,0 +1,49 @@
+---
+title: "Teaching Philosophy"
+description: "How Brandon Crisel combines rigorous engineering problems with daily reflection, low-stakes practice, and student support."
+toc: true
+---
+
+::: {.portfolio-callout .portfolio-principle}
+I want students to leave my courses able to take on an unfamiliar problem, decide how to start, and defend what they did.
+:::
+
+In statistics, that might mean explaining whether the data support a proposed change to an engineering process. In computing, it might mean figuring out which parts of a problem belong in a model and what the user needs to see.
+
+## Make it possible to say when you’re stuck
+
+Computing and statistics build on earlier ideas. If a student is unsure how to read a graph or follow the state of a program, a more advanced topic can compound that confusion. I want students to raise the question while there’s still time to work with it.
+
+:::: {.portfolio-grid}
+::: {.portfolio-card}
+**Get to know students.** I share some of my own interests and learning experiences. After class, I often walk with students to the department’s study space and work alongside them. The next conversation about unfamiliar material is easier when we’ve already talked.
+:::
+
+::: {.portfolio-card}
+**Make room to think out loud.** In Statistics I, groups explain an idea to each other and write down the questions it raises. Talking it through can reveal an assumption a student might skip when working alone. Listening gives me a clearer picture of what’s clicking.
+:::
+::::
+
+[Peer support and the student success lab](mentoring.qmd#make-help-part-of-the-course)
+
+## Let students practice and revise
+
+I use short, frequent challenges so students can make mistakes while they have room to act on feedback. A guided R drill, for example, gives students a chance to run a small analysis and inspect its output before they use the same tools on a less structured assignment. When students compare their reasoning, I can ask them to point to the part of their work that supports a conclusion. After an exam, I use reflection and corrections to help students identify gaps in understanding and change how they prepare for the next one.
+
+### How feedback carries from one class to the next
+
+::: {.portfolio-steps}
+1. **Revisit a sticking point.** Start with a question that came up in the previous lesson while the reasoning is still fresh.
+2. **Explore before the explanation.** Let students try a new problem and surface what they already know. Then introduce the concepts they can use to move forward.
+3. **Apply and reflect.** Ask students to use the new idea together, then share what they learned, what still needs attention, and how I can help.
+:::
+
+## Ask students to make and defend a choice
+
+Once students have a foundation, I give them problems with an outcome in mind and room to choose the approach. They may have to sort through information they don’t need, notice what’s missing, or decide between methods. To show understanding, students explain why they chose an approach, offer evidence for their reasoning, and apply what they learned in a new situation.
+
+In Computing Methods II, teams propose an application they think would help address an engineering problem. We agree on a feasible scope, what the result should do, and how they will demonstrate that it works. Checkpoints give me a chance to ask questions while they can still revise their design. The project gives students time to practice the work between identifying a problem and delivering a tool another person can understand and use. [Computing Methods II course overview](teaching.qmd#computing-methods-for-industrial-engineers-ii)
+
+## Pair high standards with useful feedback
+
+At my November 2026 Wally Cordes Chair lecture, *Raise the Bar. Build the Bridge. Care Enough to Challenge.*, I asked colleagues to consider one place where their students could do more of the thinking and one change that would help students take that step. I use the same questions to review my own classes. I want students to know what strong work looks like, hear specifically where their work falls short, and have a practical way to improve it. Over time, I want them to need less direction from me to make those judgments themselves. [University of Arkansas lecture recap](https://news.uark.edu/articles/83313/brandon-crisel-named-november-2026-cordes-chair)

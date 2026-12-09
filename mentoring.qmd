@@ -1,0 +1,49 @@
+---
+title: "Mentoring & Student Support"
+description: "How Brandon Crisel supports industrial engineering students, develops teaching assistants, and mentors student teams."
+toc: true
+---
+
+Students learn how to get unstuck by practicing it with other people. I build opportunities for those conversations into courses and keep them going through advising, peer teaching, and project work. The goal is for students to become more confident in making decisions and more able to help others do the same.
+
+## Make help part of the course {#make-help-part-of-the-course}
+
+I hold help sessions in the department’s student success lab alongside undergraduate teaching assistants. Students can work with peers, talk through a statistical method, or show where their code started behaving differently than they expected. Working in a space students already use makes it easier for me to ask how things are going and for them to stop with a question.
+
+:::: {.portfolio-grid}
+::: {.portfolio-card}
+**Statistics I.** When a student is struggling, a structured check-in gives us time to identify the difficulty, talk through what they tried, and agree on a next step.
+:::
+
+::: {.portfolio-card}
+**Computing Methods II.** I encourage students to visit help sessions early and regularly. By the time the larger project starts, they know where to go and how to frame a question.
+:::
+::::
+
+[Teaching philosophy and the role of feedback](philosophy.qmd#let-students-practice-and-revise)
+
+## Develop undergraduate teaching assistants
+
+Upper-level teaching assistants help sophomores learn course content and navigate the day-to-day work of engineering school. They can show a student how to pace a programming assignment or help them figure out what to try when a first approach fails.
+
+::: {.portfolio-steps}
+1. **Learn the role.** I coach assistants in communicating with students, organizing course materials, and using Blackboard.
+2. **Practice giving help.** We discuss when a guiding question can help a student take the next step and when an issue should come to the instructor.
+3. **Extend their experience.** I cross-train assistants and coordinate help hours across courses. I also help experienced assistants identify other teaching opportunities.
+:::
+
+## Help graduate teaching assistants practice teaching
+
+At the College of Engineering’s Biggadike teaching assistant workshop, graduate assistants deliver a short lesson and get feedback they can use right away. I focus on concrete choices such as where an example would clarify an explanation, when to pause, and how to check whether the audience is following. Each assistant leaves with a lesson they can adapt for a class or lab. [University coverage of the 2026 workshop](https://news.uark.edu/articles/82717/before-the-first-lecture-workshop-prepares-college-of-engineering-teaching-assistants-for-the-classroom)
+
+## The transition into Industrial Engineering {#the-transition-into-industrial-engineering}
+
+Students often have to make decisions about a major before they know what the work looks like. I help first-year engineering students understand what industrial engineers do, welcome students who choose the major on Decision Day, and help them plan the first semester in the department. I work with Engineering One-Stop advisors on that handoff, especially when a student’s course sequence needs an adjustment or they could benefit from additional support. [Engineering One-Stop advising and support](https://engineering.uark.edu/student-experience/engineering-one-stop/)
+
+I also support students through the department’s scholarship committee. In individual advising, I help students consider course sequencing alongside opportunities for internships, research, and other experiences. [Degree planning and advising contact](teaching.qmd#undergraduate-advising)
+
+## Mentor students through research and capstone
+
+In the Biggadike ePortfolio project, undergraduate researchers helped evaluate platforms, design learning modules, and study how the curriculum fit into existing courses. I supported them through development and revision. They presented their work at the ASEE Midwest Section Conference, gaining experience explaining their decisions to an audience of engineering educators. [Biggadike ePortfolio project and publications](projects.qmd#biggadike-eportfolio-project)
+
+I also advise capstone teams as they move their projects forward. I use those conversations to help teams clarify what they need to find out, describe the evidence behind a decision, and choose a next step. It’s another opportunity for students to develop the confidence to handle a difficult problem and explain what they did to others.

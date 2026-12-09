@@ -1,0 +1,77 @@
+---
+title: "Classroom Innovation"
+description: "How I use active learning, guided R practice, engineering computing projects, and responsible AI to teach students to think independently."
+toc: true
+toc-depth: 2
+---
+
+I want students to leave a course able to make decisions I used to make for them. That means choosing a statistical method from the problem in front of them, deciding how to break down a programming task, or recognizing when an answer needs another check. I build in practice and feedback early, while students have time to act on what they learn. [Teaching philosophy](philosophy.qmd)
+
+## An active learning cycle {#active-learning}
+
+In my industrial engineering courses, I use students’ reflections to shape the next class. Their responses help me decide whether to revisit an assumption, try another example, or leave more time for practice.
+
+::: {.portfolio-steps}
+1. **Revisit.** We start with a question or misconception from the previous lesson.
+2. **Explore.** Students make a first attempt at a new problem and compare ideas.
+3. **Introduce and apply.** I introduce the concepts that make sense of what students found, then groups use them to solve a related engineering problem.
+4. **Reflect.** Students tell me what clicked, what still needs work, and what support would help. That feedback shapes the next class.
+:::
+
+I also build in places to get unstuck outside class. Students can work together in the student success lab, talk through a problem with a teaching assistant, or ask me to help them find a starting point. In my Wally Cordes Chair lecture, I shared how I use these routines to help students take the risk of explaining a half-formed idea or asking a question. [University coverage of the Cordes Chair lecture](https://news.uark.edu/articles/83313/brandon-crisel-named-november-2026-cordes-chair) · [Mentoring and student support](mentoring.qmd)
+
+## Statistics through questions and data {#statistics-with-r}
+
+In Statistics for Industrial Engineers I, small groups discuss why a method fits a question and write down the questions that helped them reason through it. When several groups have the same misconception, I can follow up in class or online.
+
+:::: {.portfolio-grid}
+::: {.portfolio-card}
+### Guided R drills
+
+I demonstrate how the data, code, and output fit together. Students then try the skill on a different dataset while there’s time to ask for help.
+:::
+
+::: {.portfolio-card}
+### Decisions from data
+
+I rebuilt homework in Blackboard to ask students to compute, visualize, and interpret their results. For a confidence interval, I ask what’s being estimated, what uncertainty remains, and what it means for the engineering decision.
+:::
+::::
+
+[Course overview](teaching.qmd)
+
+## From programming exercises to engineering projects {#open-ended-computing}
+
+:::: {.portfolio-grid}
+::: {.portfolio-card}
+### Computing Methods I
+
+I moved from three meetings a week to four so students could practice with shorter exercises before using the same concepts in larger programs. The extra meeting gives us time to spot problems before they compound.
+:::
+
+::: {.portfolio-card}
+### Computing Methods II
+
+I introduced a web interface with Vaadin and shifted the work toward open-ended engineering problems. Checkpoints give students a reason to start early and time to revise a design. For the final project, students choose a topic and dataset within shared requirements and explain the choices they made.
+:::
+::::
+
+An open-ended final project gives students an artifact they can return to when explaining their skills. [Biggadike ePortfolio Project](projects.qmd#biggadike-eportfolio-project)
+
+## Responsible AI in day-to-day teaching {#responsible-ai-in-practice}
+
+I have used generative AI in statistics to show how a problem can be varied for more practice. A student might explore a new context for a hypothesis test and then decide which assumptions and method fit it. In computing, I teach students how to investigate an unfamiliar library, ask for help interpreting an error, and check the advice before acting on it.
+
+::: {.portfolio-callout}
+**A prompt that leaves the debugging to the student**
+
+> Explain what this Java exception means and suggest two things I could inspect to find its cause.
+
+The student still has to trace the program, decide what to change, and check whether the change solves the problem.
+:::
+
+I expect students to document material assistance and explain how it affected their work. If a tool suggests a method, students need to know what it does, why it fits, and how they checked it. I want them to be able to make the next decision independently, even when the problem or the tool changes. My spring 2027 AI Teaching Fellows project will extend this work to assessment in Computing Methods II. [Planned fellowship pilot](projects.qmd#responsible-ai-use-in-computing-methods)
+
+## Before industrial engineering {#first-year-engineering}
+
+In the First-Year Engineering Program, students watched short explanations and answered recall questions before class. We used class time to tackle hands-on problems in groups. I developed an introductory computing theme using TI-RSLK robots and redesigned electronics labs. A robot gives students a concrete way to test a prediction about their code, see what happened, and decide what to change. [Background in mathematics and first-year engineering](about.qmd) · [First-Year Engineering Experience proceedings](https://peer.asee.org/preparing-engineering-students-for-the-fall-semester-through-a-summer-math-bridge-program)

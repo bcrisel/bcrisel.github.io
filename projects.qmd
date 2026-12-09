@@ -1,22 +1,94 @@
 ---
 title: "Projects"
-description: "Engineering education projects on student portfolios, responsible AI use, and the transition to college mathematics."
+description: "Engineering education projects on student portfolios, responsible AI, and the transition into engineering."
 toc: true
+toc-depth: 2
 ---
+
+My education projects ask how we can help students get started in engineering, show what they know, and carry that knowledge into their next course or job. The work ranges from a summer math bridge program to classroom assessments that ask students to explain their own computing decisions.
 
 ## Biggadike ePortfolio Project {#biggadike-eportfolio-project}
 
-Engineering students finish plenty of work worth sharing. The challenge is giving them a way to save it, explain their contribution, and show how their skills grow across courses. With support from an inaugural Biggadike Innovation Grant, I worked with Alyssa Ball and Jacob Holmes to develop a portfolio curriculum that could fit into existing engineering courses. [University of Arkansas project profile](https://news.uark.edu/articles/66776/empowering-engineering-students-the-impact-of-eportfolios-and-the-biggadike-innovation-grant)
+Engineering students finish plenty of work worth sharing, starting well before capstone. We wanted students to have a place to save that work, explain their own contribution, and show how their skills grow across courses. With an inaugural Biggadike Innovation Grant, I worked with Alyssa Ball and Jacob Holmes to develop a portfolio curriculum that could fit into existing engineering courses. [University of Arkansas project profile](https://news.uark.edu/articles/66776/empowering-engineering-students-the-impact-of-eportfolios-and-the-biggadike-innovation-grant)
 
-We evaluated tools and chose Quarto because students could build and maintain a site without paying for a platform or relying on continued university access. We built self-paced modules and assignments to help students get started, document their work, and personalize their sites. Alyssa and I later reported on two semesters of implementation and how feedback informed revisions to the materials. [2024 ASEE Midwest paper](https://peer.asee.org/49341)
+:::: {.portfolio-grid}
+::: {.portfolio-card}
+### Choose a platform
 
-- [2023 ASEE Midwest conference paper on curriculum design](https://peer.asee.org/developing-and-implementing-eportfolio-coursework-to-leverage-engineering-students-skillsets-for-improved-career-development.pdf)
-- [University of Arkansas announcement of the inaugural grants](https://news.uark.edu/articles/62975/college-of-engineering-awards-inaugural-group-of-grants-in-its-big-program)
+We chose Quarto after evaluating several tools for cost, ease of use, and access after graduation. We built self-paced modules to help students create a site, choose work to share, and explain what they did.
+:::
+
+::: {.portfolio-card}
+### Test it in class
+
+We started in introductory industrial engineering and a first-year honors engineering section in fall 2023. An introductory project in data visualization gave students something concrete to add.
+:::
+
+::: {.portfolio-card}
+### Refine the materials
+
+When students encountered markup errors or struggled to embed documents, we revised the troubleshooting guidance. We used the updated materials in spring 2024.
+:::
+::::
+
+Looking at the work students chose helped us identify good candidates for public portfolios. Open-ended projects, such as the Computing Methods II final project, give students room to choose their own data or topic and explain the engineering decisions that make the work theirs. [2023 ASEE Midwest paper on curriculum design](https://peer.asee.org/developing-and-implementing-eportfolio-coursework-to-leverage-engineering-students-skillsets-for-improved-career-development.pdf) · [2024 ASEE Midwest paper on implementation](https://peer.asee.org/enhancing-career-development-for-engineering-students-through-e-portfolio-curriculum-implementation) · [Mentoring undergraduate researchers](mentoring.qmd)
 
 ## Responsible AI use in Computing Methods II {#responsible-ai-use-in-computing-methods}
 
-I was selected for the College of Engineering’s AI Teaching Fellows Pilot to bring responsible AI use into Computing Methods for Industrial Engineers II in spring 2027. The college-wide pilot emphasizes checking AI-generated results, documenting AI use, and exercising engineering judgment. Fellows will collect evidence on student learning and AI literacy to inform their next iterations. [University of Arkansas announcement](https://news.uark.edu/articles/83278/engineering-faculty-put-ai-to-the-test-in-the-classroom)
+**AI Teaching Fellows Pilot · Spring 2027**
+
+A working program tells me that a solution was produced. To understand what a student can do independently, I also need to see whether they can organize a computational problem and explain the decisions in their own work. I joined the College of Engineering’s AI Teaching Fellows Pilot to test a way of assessing both. It builds on my existing practice of asking students to verify and document AI assistance. [AI Teaching Fellows announcement](https://news.uark.edu/articles/83278/engineering-faculty-put-ai-to-the-test-in-the-classroom) · [Current classroom AI practice](innovation.qmd#responsible-ai-in-practice)
+
+:::: {.portfolio-grid}
+::: {.portfolio-card}
+### A shared engineering scenario
+
+Students will identify the data, tools, and sequence of steps a problem requires. I’ll ask them to explain why the approach they propose fits.
+:::
+
+::: {.portfolio-card}
+### Questions about the student’s work
+
+Students will explain choices in their assignments, such as how they organized data or what would happen if an assumption changed. I’ll use instructor-directed AI to draft questions and review them for accuracy, coverage, and comparable difficulty.
+:::
+::::
+
+I plan to look across assignment performance, AI-use documentation, assessment responses, and student reflections. I want to understand where those sources of evidence tell the same story and where they reveal a gap worth addressing. I also plan to share the assessment framework with colleagues who teach courses built around models, designs, analyses, or other complex work.
 
 ## Summer math bridge program {#summer-math-bridge}
 
-With Aysa Galbraith, Leslie Bartsch Massey, and Heath Schluterman, I studied an accelerated summer math program for incoming engineering students. The program gave students early practice with college mathematics and an opportunity to revisit their fall placement. Our 2021 paper describes the program and examines how participants subsequently fared in mathematics and continued in engineering. [First-Year Engineering Experience paper](https://peer.asee.org/preparing-engineering-students-for-the-fall-semester-through-a-summer-math-bridge-program)
+Students who start engineering below Calculus I face an early decision about how to build their math skills and keep their degree plan moving. In summer 2019, the First-Year Engineering Program and College of Engineering offered a free, week-long Engineering Math Acceleration Program.
+
+::: {.portfolio-callout}
+**What students could do in a week**
+
+Practice math with ALEKS, meet classmates and get to know campus resources, and reassess their math placement before fall classes.
+:::
+
+I worked with Aysa Galbraith, Leslie Bartsch Massey, and Heath Schluterman to study the 2019 cohort. We tracked changes during the program and compared fall math performance and retention with other students in the first-year cohort.
+
+:::: {.portfolio-grid}
+::: {.portfolio-card}
+[45]{.portfolio-measure}
+
+Incoming engineering students participated in the bridge program.
+:::
+
+::: {.portfolio-card}
+[14.8 points]{.portfolio-measure}
+
+Average gain on the ALEKS placement assessment among the 43 participants with paired scores.
+:::
+
+::: {.portfolio-card}
+[23%]{.portfolio-measure}
+
+Share of participants with final scores who qualified for a higher placement than their ACT or SAT math score indicated.
+:::
+::::
+
+Participants passed their first fall math course at higher rates overall, though students who moved into calculus still faced a difficult first semester. The study followed one small, nonrandomized group, and pandemic disruptions complicated the longer-term comparisons. [2021 First-Year Engineering Experience paper](https://peer.asee.org/preparing-engineering-students-for-the-fall-semester-through-a-summer-math-bridge-program)
+
+## How students experience their first year {#first-year-engineering-attitudes}
+
+In a related study, I worked with colleagues to examine how students’ views of engineering changed over their first semester. We used surveys at the start of fall and spring semesters and looked at students entering with different levels of mathematics preparation. We found changes in how students viewed engineering and their interest in campus involvement. The study helped us think about what first-year support should address alongside academic preparation. [2018 First-Year Engineering Experience paper](https://peer.asee.org/an-analysis-of-freshman-engineering-student-attitudes) · [More publications](CV.qmd)

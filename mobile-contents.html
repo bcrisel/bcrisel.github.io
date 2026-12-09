@@ -1,0 +1,23 @@
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const title = document.querySelector('#title-block-header');
+  const contents = document.querySelector('#TOC > ul');
+  if (!title || !contents) return;
+
+  const details = document.createElement('details');
+  details.className = 'portfolio-mobile-contents';
+  const summary = document.createElement('summary');
+  summary.textContent = 'On this page';
+  const links = contents.cloneNode(true);
+  for (const link of links.querySelectorAll('a')) {
+    link.removeAttribute('id');
+    link.removeAttribute('class');
+    link.removeAttribute('data-scroll-target');
+  }
+  links.addEventListener('click', (event) => {
+    if (event.target.closest('a')) details.open = false;
+  });
+  details.append(summary, links);
+  title.after(details);
+});
+</script>

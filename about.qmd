@@ -4,22 +4,59 @@ description: "Brandon Crisel's background in mathematics, industrial engineering
 toc: true
 ---
 
-I’m Brandon Crisel (he/him). I’m an advanced instructor and undergraduate advisor in the Department of Industrial Engineering at the University of Arkansas in Fayetteville. I teach engineering statistics and computing, advise industrial engineering undergraduates, and mentor students who are learning to teach and do research. [University of Arkansas faculty directory](https://directory.uark.edu/people/bcrisel)
+I’m Brandon Crisel (he/him), an advanced instructor and undergraduate advisor in Industrial Engineering at the University of Arkansas. I teach statistics and computing and mentor student researchers and teaching assistants. [University of Arkansas faculty directory](https://directory.uark.edu/people/bcrisel)
 
-## From mathematics to engineering
+I grew up near Heber Springs, Arkansas, and was a first-generation college student. In advising, I try to make it clear how course choices fit together, where to find help, and what students can do when their plans change.
 
-I began teaching at the University of Arkansas in 2009 in Mathematical Sciences. My work there included teaching introductory mathematics, helping develop online courses, and coordinating mathematics placement testing. I later taught introductory engineering in the First-Year Engineering Program and helped redesign its electronics and robotics coursework. In July 2022, I joined the Department of Industrial Engineering. [First-Year Engineering Experience proceedings](https://peer.asee.org/preparing-engineering-students-for-the-fall-semester-through-a-summer-math-bridge-program) · [2022 College of Engineering announcement](https://news.uark.edu/articles/62975/college-of-engineering-awards-inaugural-group-of-grants-in-its-big-program)
+## Teaching career
 
-My graduate work in industrial engineering focused on systems reliability. My education research now looks at how programs can support students as they enter engineering, develop technical skills, and prepare for careers. Through the Biggadike ePortfolio project, I work with students to make their skills visible using examples from their coursework. [Biggadike ePortfolio project](projects.qmd)
+::: {.portfolio-timeline}
+1. **Mathematical Sciences · 2009–2016.** After studying mathematics and statistics at Arkansas State University, I joined the University of Arkansas to teach courses including college algebra, mathematical reasoning, and finite mathematics. I helped develop online and flipped courses and coordinated mathematics placement.
 
-## Working with students
+2. **First-Year Engineering · 2014–2022.** I began teaching introductory engineering in 2014 and advising in 2015. I developed a computing theme that used robots to make the behavior of students’ programs visible. I also helped develop summer math bridge programs for incoming engineering students. [Summer math bridge proceedings](https://peer.asee.org/preparing-engineering-students-for-the-fall-semester-through-a-summer-math-bridge-program)
 
-I want students to learn how to tackle difficult problems independently and feel comfortable asking for help as they develop that independence. I explored how course design and relationships can support both goals in my November 2026 Wally Cordes Chair lecture, *Raise the Bar. Build the Bridge. Care Enough to Challenge.* [University coverage of the Cordes Chair lecture](https://news.uark.edu/articles/83313/brandon-crisel-named-november-2026-cordes-chair)
+3. **Industrial Engineering · 2022–present.** I completed my master’s project on the reliability of silicon carbide devices in 2021 and joined the department in July 2022. I use R to connect statistical inference to engineering questions and guide computing students from structured exercises to open-ended projects. [Courses and advising](teaching.qmd)
+:::
 
-Outside the classroom, I advise the university’s Tabletop Gaming Club and volunteer with FIRST Robotics, where younger students encounter engineering through hands-on challenges and competition. [University profile of teaching and service](https://news.uark.edu/articles/83313/brandon-crisel-named-november-2026-cordes-chair)
+::: {.portfolio-callout}
+I want students to have enough practice and feedback to take on hard work with increasing independence. In my 2026 Cordes Chair lecture, I shared how I set high expectations and build in opportunities for students to ask questions and learn from mistakes. [Teaching philosophy](philosophy.qmd)
+:::
+
+## Current work
+
+:::: {.portfolio-grid}
+::: {.portfolio-card}
+### Course design
+
+I build classroom time around solving problems, trying out ideas, and discussing what students find. [Curriculum and teaching innovations](innovation.qmd)
+:::
+
+::: {.portfolio-card}
+### Student ePortfolios
+
+I started the Biggadike ePortfolio project with undergraduate collaborators so students could use their coursework to explain what they know and what they can do. [ePortfolio research and projects](projects.qmd)
+:::
+
+::: {.portfolio-card}
+### Mentoring and outreach
+
+I train undergraduate teaching assistants and volunteer with FIRST programs, including judging at FIRST LEGO League and refereeing at FIRST Tech Challenge. [Mentoring and outreach](mentoring.qmd)
+:::
+::::
+
+## Away from the classroom {#away-from-the-classroom}
+
+I advise the university’s Tabletop Gaming Club. At my Cordes Chair lecture, I shared a few things I make outside work, including a desk built from woods with naturally different colors and a tray for tabletop dice. [University coverage of my teaching and service](https://news.uark.edu/articles/83313/brandon-crisel-named-november-2026-cordes-chair)
+
+::: {.portfolio-gallery}
+![A desk I built from naturally colored woods](images/woodworking-desk.webp){fig-alt="A standing desk with a wooden top made from alternating dark, red, and golden strips" loading="lazy" width="960" height="720"}
+
+![A wooden dice tray I made for tabletop games](images/tabletop-dice-tray.webp){fig-alt="Polyhedral dice in a reddish wooden tray with an inlaid border" loading="lazy" width="960" height="720"}
+:::
 
 ## Contact
 
 - [Email me at bcrisel@uark.edu](mailto:bcrisel@uark.edu)
 - [University of Arkansas faculty directory](https://directory.uark.edu/people/bcrisel)
 - [Connect on LinkedIn](https://www.linkedin.com/in/brandon-crisel-43ab7552/)
+- [Academic CV](CV.qmd)
