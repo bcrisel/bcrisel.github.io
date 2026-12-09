@@ -1,8 +1,9 @@
 project:
   type: website
+  output-dir: docs
 
 website:
-  title: "Brandon Crisel's Home"
+  title: "Brandon Crisel's Intro"
   navbar:
     left:
       - projects.qmd
