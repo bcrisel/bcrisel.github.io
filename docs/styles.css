@@ -90,7 +90,8 @@ a:hover {
 
 #quarto-header .nav-link:hover,
 #quarto-header .nav-link.active,
-#quarto-header .nav-link.show {
+#quarto-header .nav-link.show,
+body:has(#quarto-sidebar .sidebar-link.active) #nav-menu-teaching {
   color: var(--portfolio-accent);
   text-decoration: underline;
   text-decoration-thickness: 2px;
@@ -333,17 +334,17 @@ a:hover {
   margin: 0 0 0.45rem;
 }
 
-.portfolio-directory-item h3 a {
+.portfolio-directory-link {
   color: var(--portfolio-ink);
   text-decoration: none;
 }
 
-.portfolio-directory-item h3 a:hover {
+.portfolio-directory-link:hover {
   color: var(--portfolio-accent);
   text-decoration: underline;
 }
 
-.portfolio-directory-item h3 a::after {
+.portfolio-directory-link::after {
   content: "";
   inset: 0;
   position: absolute;

@@ -38,7 +38,7 @@ Course redesigns and responsible AI use in engineering instruction.
 
 ### Computing Methods for Industrial Engineers II
 
-**INEG 22203** builds on that foundation with data structures, algorithms, and software libraries. Students use Java to analyze data, formulate a scheduling problem, and build interfaces for analytical tools. In the final project, teams develop an application for an engineering problem they choose. They work with me to set scope and milestones, then implement and present their solution. The course is also the setting for my [responsible AI use pilot](projects.qmd#responsible-ai-use-in-computing-methods).
+**INEG 22203** builds on that foundation with data structures, algorithms, and software libraries. Students use Java to analyze data, formulate a scheduling problem, and build interfaces for analytical tools. In the final project, teams develop an application for an engineering problem they choose. They work with me to set scope and milestones, then implement and present their solution. Students document their project through the [Biggadike ePortfolio Project](projects.qmd#biggadike-course-projects). The course is also the setting for my [responsible AI use pilot](projects.qmd#responsible-ai-use-in-computing-methods).
 
 ### Statistics for Industrial Engineers I
 

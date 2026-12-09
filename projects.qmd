@@ -31,7 +31,11 @@ When students encountered markup errors or struggled to embed documents, we revi
 :::
 ::::
 
-Looking at the work students chose helped us identify good candidates for public portfolios. Open-ended projects, such as the Computing Methods II final project, give students room to choose their own data or topic and explain the engineering decisions that make the work theirs. [2023 ASEE Midwest paper on curriculum design](https://peer.asee.org/developing-and-implementing-eportfolio-coursework-to-leverage-engineering-students-skillsets-for-improved-career-development.pdf) · [2024 ASEE Midwest paper on implementation](https://peer.asee.org/enhancing-career-development-for-engineering-students-through-e-portfolio-curriculum-implementation) · [Mentoring undergraduate researchers](mentoring.qmd)
+### Where students use it now {#biggadike-course-projects}
+
+The ePortfolio work is now part of course projects in **Computing Methods for Industrial Engineers II (INEG 22203)** and **Introduction to Operations Research (INEG 26103)**. In each course, students use their ePortfolio to document their project, explain what they contributed, and show the reasoning behind their decisions. [University of Arkansas course catalog](https://catalog.uark.edu/undergraduatecatalog/coursesofinstruction/ineg/)
+
+[2023 ASEE Midwest paper on curriculum design](https://peer.asee.org/developing-and-implementing-eportfolio-coursework-to-leverage-engineering-students-skillsets-for-improved-career-development.pdf) · [2024 ASEE Midwest paper on implementation](https://peer.asee.org/enhancing-career-development-for-engineering-students-through-e-portfolio-curriculum-implementation) · [Mentoring undergraduate researchers](mentoring.qmd)
 
 ## Responsible AI use in Computing Methods II {#responsible-ai-use-in-computing-methods}
 

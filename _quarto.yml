@@ -26,7 +26,16 @@ website:
         text: Home
       - href: about.qmd
         text: About
-      - sidebar:teaching
+      - text: Teaching
+        menu: &teaching-pages
+          - href: teaching.qmd
+            text: Teaching & Advising
+          - href: philosophy.qmd
+            text: Teaching Philosophy
+          - href: innovation.qmd
+            text: Classroom Innovation
+          - href: mentoring.qmd
+            text: Mentoring & Student Support
       - href: projects.qmd
         text: Projects
       - href: CV.qmd
@@ -35,15 +44,7 @@ website:
     - id: teaching
       title: Teaching
       style: floating
-      contents:
-        - href: teaching.qmd
-          text: Teaching & Advising
-        - href: philosophy.qmd
-          text: Teaching Philosophy
-        - href: innovation.qmd
-          text: Classroom Innovation
-        - href: mentoring.qmd
-          text: Mentoring & Student Support
+      contents: *teaching-pages
   page-footer:
     left: Brandon Crisel · University of Arkansas
     right: "[Email](mailto:bcrisel@uark.edu) · [Faculty directory](https://directory.uark.edu/people/bcrisel) · [LinkedIn](https://www.linkedin.com/in/brandon-crisel-43ab7552/)"

@@ -56,7 +56,7 @@ I introduced a web interface with Vaadin and shifted the work toward open-ended 
 :::
 ::::
 
-An open-ended final project gives students an artifact they can return to when explaining their skills. [Biggadike ePortfolio Project](projects.qmd#biggadike-eportfolio-project)
+Students document their final project in an ePortfolio, where they can explain what they built and why they made particular design choices. [Biggadike ePortfolio Project](projects.qmd#biggadike-course-projects)
 
 ## Responsible AI in day-to-day teaching {#responsible-ai-in-practice}
 

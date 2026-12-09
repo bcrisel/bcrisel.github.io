@@ -5,6 +5,7 @@ image: cordes-chair.jpg
 image-alt: Brandon Crisel holding the Cordes Chair award beside the Wally Cordes Chair
 title-block-style: none
 page-layout: full
+anchor-sections: false
 ---
 
 ::: {.portfolio-home}
@@ -40,25 +41,25 @@ I teach statistics and computing in industrial engineering. I help students work
 
 ::: {.portfolio-directory}
 ::: {.portfolio-directory-item}
-### [Teaching & advising](teaching.qmd)
+### [Teaching & advising](teaching.qmd){.portfolio-directory-link}
 
 The computing and statistics courses I teach, how they fit into the industrial engineering degree, and how to prepare for an advising meeting.
 :::
 
 ::: {.portfolio-directory-item}
-### [Teaching philosophy](philosophy.qmd)
+### [Teaching philosophy](philosophy.qmd){.portfolio-directory-link}
 
 How I set high expectations and help students build the confidence to tackle unfamiliar problems, drawing on my 2026 Cordes Chair lecture.
 :::
 
 ::: {.portfolio-directory-item}
-### [Classroom innovation](innovation.qmd)
+### [Classroom innovation](innovation.qmd){.portfolio-directory-link}
 
 How I use active learning, feedback, and open-ended assignments to make students’ reasoning visible.
 :::
 
 ::: {.portfolio-directory-item}
-### [Mentoring & student support](mentoring.qmd)
+### [Mentoring & student support](mentoring.qmd){.portfolio-directory-link}
 
 How I develop teaching assistants, make help easier to reach, and mentor students through research and professional decisions.
 :::
@@ -72,7 +73,7 @@ How I develop teaching assistants, make help easier to reach, and mentor student
 ::: {.highlight-card .highlight-featured}
 ### [Biggadike ePortfolio Project](projects.qmd#biggadike-eportfolio-project)
 
-My collaborators and I developed assignments and self-paced modules that help engineering students choose work samples, explain what they contributed, and show how their skills develop over time.
+My collaborators and I developed assignments and self-paced modules that help engineering students show what they contributed to a project. Students now use ePortfolios for course projects in Computing Methods II and Introduction to Operations Research.
 
 [Read the implementation study](https://peer.asee.org/enhancing-career-development-for-engineering-students-through-e-portfolio-curriculum-implementation)
 :::
