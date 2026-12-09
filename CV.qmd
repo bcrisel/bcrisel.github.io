@@ -1,3 +1,52 @@
 ---
 title: "CV"
+description: "Selected appointments, education, publications, honors, and service for Brandon Crisel."
+toc: true
 ---
+
+**Brandon Crisel**\
+Department of Industrial Engineering · University of Arkansas, Fayetteville\
+[bcrisel@uark.edu](mailto:bcrisel@uark.edu) · [Faculty directory](https://directory.uark.edu/people/bcrisel)
+
+## Academic appointments
+
+- **Department of Industrial Engineering, University of Arkansas.** Joined in July 2022 and currently serves as Advanced Instructor and Undergraduate Advisor. Teaches statistics and computing, advises undergraduates, and mentors student researchers and undergraduate teaching assistants. [2022 College of Engineering announcement](https://news.uark.edu/articles/62975/college-of-engineering-awards-inaugural-group-of-grants-in-its-big-program) · [University profile](https://news.uark.edu/articles/83313/brandon-crisel-named-november-2026-cordes-chair)
+- **First-Year Engineering Program, University of Arkansas.** Taught introductory engineering, helped redesign the electronics and robotics theme, and developed the computing theme. [First-Year Engineering Experience proceedings](https://peer.asee.org/preparing-engineering-students-for-the-fall-semester-through-a-summer-math-bridge-program)
+- **Department of Mathematical Sciences, University of Arkansas.** Began teaching at the university in 2009. Taught introductory mathematics, helped develop online courses, and coordinated testing and mathematics placement. [First-Year Engineering Experience proceedings](https://peer.asee.org/preparing-engineering-students-for-the-fall-semester-through-a-summer-math-bridge-program) · [University profile](https://news.uark.edu/articles/83313/brandon-crisel-named-november-2026-cordes-chair)
+
+## Education
+
+- **M.S. in Industrial Engineering**, University of Arkansas, 2021. Graduate work in systems reliability and data analysis.
+- **M.S. in Mathematics**, Arkansas State University, 2008. Emphasis in statistics.
+- **B.S. in Mathematics**, Arkansas State University, 2006.
+
+[2022–23 Industrial Engineering annual report](https://engineering.uark.edu/industrial-engineering/_documents/2022-2023_annnual_report.pdf#page=52) · [University of Arkansas 2021 commencement program](https://registrar.uark.edu/_resources/pdf/spring-2021-commencement-program-book-new.pdf#page=24)
+
+## Selected publications
+
+- Ball, A. J., & Crisel, B. (2024). ASEE Midwest Section Conference. [Enhancing Career Development for Engineering Students Through e-Portfolio Curriculum Implementation](https://peer.asee.org/enhancing-career-development-for-engineering-students-through-e-portfolio-curriculum-implementation)
+- Ball, A., Holmes, J., & Crisel, B. (2024). Presented at the 2023 ASEE Midwest Section Conference. [Developing and Implementing ePortfolio Coursework to Leverage Engineering Students’ Skillsets for Improved Career Development](https://peer.asee.org/developing-and-implementing-eportfolio-coursework-to-leverage-engineering-students-skillsets-for-improved-career-development)
+- Galbraith, A., Schluterman, H., Massey, L., Crisel, B., & Rainwater, C. (2022). ASEE Annual Conference & Exposition. [Exploring the Relationship Between Initial Mathematics Course in College and Engineering Graduation Rates](https://peer.asee.org/exploring-the-relationship-between-initial-mathematics-course-in-college-and-engineering-graduation-rates)
+- Galbraith, A., Massey, L. B., Schluterman, H. A., & Crisel, B. (2021). First-Year Engineering Experience Conference. [Preparing Engineering Students for the Fall Semester through a Summer Math Bridge Program](https://peer.asee.org/preparing-engineering-students-for-the-fall-semester-through-a-summer-math-bridge-program)
+- Galbraith, A., Schluterman, H. A., Massey, L. B., & Crisel, B. (2019). First-Year Engineering Experience Conference. [Hands-on Laboratory Exercises for Engineering Applications of Mathematics Course](https://peer.asee.org/hands-on-laboratory-exercises-for-engineering-applications-of-mathematics-course)
+
+[ASEE PEER author profile](https://peer.asee.org/authors/39994)
+
+## Selected honors, grant, and credential
+
+- **Wally Cordes Chair**, November 2026, Wally Cordes Teaching and Faculty Support Center. Presented *Raise the Bar. Build the Bridge. Care Enough to Challenge.* [University announcement](https://news.uark.edu/articles/83313/brandon-crisel-named-november-2026-cordes-chair)
+- **Inclusive Education Award**, 2026, University of Arkansas. [University announcement](https://news.uark.edu/articles/83223/disability-awareness-awards-recognize-campus-leaders-advancing-accessibility)
+- **Teaching Academy Fellow**, inducted in 2025, University of Arkansas. [University announcement](https://news.uark.edu/articles/80510/2025-teaching-academy-fellows-inducted)
+- **Faculty Commendation for Teaching Development**, 2025, Wally Cordes Teaching and Faculty Support Center. [University announcement](https://news.uark.edu/articles/80196/u-of-a-celebrates-excellence-in-teaching-at-2025-faculty-teaching-awards-reception)
+- **Biggadike Innovation Grant**, 2022, inaugural funding round, for *Student ePortfolios*. [University announcement](https://news.uark.edu/articles/62975/college-of-engineering-awards-inaugural-group-of-grants-in-its-big-program)
+- **Inaugural Dean’s Non-Tenure Track Teaching Award**, College of Engineering. [Teaching Academy induction](https://news.uark.edu/articles/80510/2025-teaching-academy-fellows-inducted) · [ASEE proceedings author biography](https://peer.asee.org/enhancing-career-development-for-engineering-students-through-e-portfolio-curriculum-implementation.pdf#page=5)
+- **Departmental Award for Teaching**, First-Year Engineering Program. [ASEE proceedings author biography](https://peer.asee.org/enhancing-career-development-for-engineering-students-through-e-portfolio-curriculum-implementation.pdf#page=5)
+- **Department Award for Service to Students**, Industrial Engineering. [ASEE proceedings author biography](https://peer.asee.org/enhancing-career-development-for-engineering-students-through-e-portfolio-curriculum-implementation.pdf#page=5)
+- **Certificate in Effective College Instruction**, Association of College and University Educators (ACUE). [University profile](https://news.uark.edu/articles/83313/brandon-crisel-named-november-2026-cordes-chair)
+
+## Service and affiliations
+
+- Undergraduate Studies Committee, Department of Industrial Engineering. [Teaching Academy induction](https://news.uark.edu/articles/80510/2025-teaching-academy-fellows-inducted)
+- Faculty advisor, University of Arkansas Tabletop Gaming Club. [University profile](https://news.uark.edu/articles/83313/brandon-crisel-named-november-2026-cordes-chair)
+- Volunteer, FIRST Robotics. [University profile](https://news.uark.edu/articles/83313/brandon-crisel-named-november-2026-cordes-chair)
+- American Society for Engineering Education, Institute of Industrial and Systems Engineers, and Alpha Tau Omega. [ASEE proceedings author biography](https://peer.asee.org/enhancing-career-development-for-engineering-students-through-e-portfolio-curriculum-implementation.pdf#page=5)

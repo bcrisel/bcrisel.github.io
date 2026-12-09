@@ -1,37 +1,149 @@
 [
   {
+    "objectID": "CV.html",
+    "href": "CV.html",
+    "title": "CV",
+    "section": "",
+    "text": "Brandon Crisel\nDepartment of Industrial Engineering · University of Arkansas, Fayetteville\nbcrisel@uark.edu · Faculty directory"
+  },
+  {
+    "objectID": "CV.html#academic-appointments",
+    "href": "CV.html#academic-appointments",
+    "title": "CV",
+    "section": "Academic appointments",
+    "text": "Academic appointments\n\nDepartment of Industrial Engineering, University of Arkansas. Joined in July 2022 and currently serves as Advanced Instructor and Undergraduate Advisor. Teaches statistics and computing, advises undergraduates, and mentors student researchers and undergraduate teaching assistants. 2022 College of Engineering announcement · University profile\nFirst-Year Engineering Program, University of Arkansas. Taught introductory engineering, helped redesign the electronics and robotics theme, and developed the computing theme. First-Year Engineering Experience proceedings\nDepartment of Mathematical Sciences, University of Arkansas. Began teaching at the university in 2009. Taught introductory mathematics, helped develop online courses, and coordinated testing and mathematics placement. First-Year Engineering Experience proceedings · University profile"
+  },
+  {
+    "objectID": "CV.html#education",
+    "href": "CV.html#education",
+    "title": "CV",
+    "section": "Education",
+    "text": "Education\n\nM.S. in Industrial Engineering, University of Arkansas, 2021. Graduate work in systems reliability and data analysis.\nM.S. in Mathematics, Arkansas State University, 2008. Emphasis in statistics.\nB.S. in Mathematics, Arkansas State University, 2006.\n\n2022–23 Industrial Engineering annual report · University of Arkansas 2021 commencement program"
+  },
+  {
+    "objectID": "CV.html#selected-publications",
+    "href": "CV.html#selected-publications",
+    "title": "CV",
+    "section": "Selected publications",
+    "text": "Selected publications\n\nBall, A. J., & Crisel, B. (2024). ASEE Midwest Section Conference. Enhancing Career Development for Engineering Students Through e-Portfolio Curriculum Implementation\nBall, A., Holmes, J., & Crisel, B. (2024). Presented at the 2023 ASEE Midwest Section Conference. Developing and Implementing ePortfolio Coursework to Leverage Engineering Students’ Skillsets for Improved Career Development\nGalbraith, A., Schluterman, H., Massey, L., Crisel, B., & Rainwater, C. (2022). ASEE Annual Conference & Exposition. Exploring the Relationship Between Initial Mathematics Course in College and Engineering Graduation Rates\nGalbraith, A., Massey, L. B., Schluterman, H. A., & Crisel, B. (2021). First-Year Engineering Experience Conference. Preparing Engineering Students for the Fall Semester through a Summer Math Bridge Program\nGalbraith, A., Schluterman, H. A., Massey, L. B., & Crisel, B. (2019). First-Year Engineering Experience Conference. Hands-on Laboratory Exercises for Engineering Applications of Mathematics Course\n\nASEE PEER author profile"
+  },
+  {
+    "objectID": "CV.html#selected-honors-grant-and-credential",
+    "href": "CV.html#selected-honors-grant-and-credential",
+    "title": "CV",
+    "section": "Selected honors, grant, and credential",
+    "text": "Selected honors, grant, and credential\n\nWally Cordes Chair, November 2026, Wally Cordes Teaching and Faculty Support Center. Presented Raise the Bar. Build the Bridge. Care Enough to Challenge. University announcement\nInclusive Education Award, 2026, University of Arkansas. University announcement\nTeaching Academy Fellow, inducted in 2025, University of Arkansas. University announcement\nFaculty Commendation for Teaching Development, 2025, Wally Cordes Teaching and Faculty Support Center. University announcement\nBiggadike Innovation Grant, 2022, inaugural funding round, for Student ePortfolios. University announcement\nInaugural Dean’s Non-Tenure Track Teaching Award, College of Engineering. Teaching Academy induction · ASEE proceedings author biography\nDepartmental Award for Teaching, First-Year Engineering Program. ASEE proceedings author biography\nDepartment Award for Service to Students, Industrial Engineering. ASEE proceedings author biography\nCertificate in Effective College Instruction, Association of College and University Educators (ACUE). University profile"
+  },
+  {
+    "objectID": "CV.html#service-and-affiliations",
+    "href": "CV.html#service-and-affiliations",
+    "title": "CV",
+    "section": "Service and affiliations",
+    "text": "Service and affiliations\n\nUndergraduate Studies Committee, Department of Industrial Engineering. Teaching Academy induction\nFaculty advisor, University of Arkansas Tabletop Gaming Club. University profile\nVolunteer, FIRST Robotics. University profile\nAmerican Society for Engineering Education, Institute of Industrial and Systems Engineers, and Alpha Tau Omega. ASEE proceedings author biography"
+  },
+  {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Welcome To My Blog\n\n\n\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nDec 8, 2024\n\n\nTristan O’Malley\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\n\n\n\nnews\n\n\ncode\n\n\nanalysis\n\n\n\n\n\n\n\n\n\nDec 11, 2024\n\n\nHarlow Malloc\n\n\n\n\n\n\nNo matching items"
+    "text": "Engineering students finish plenty of work worth sharing. The challenge is giving them a way to save it, explain their contribution, and show how their skills grow across courses. With support from an inaugural Biggadike Innovation Grant, I worked with Alyssa Ball and Jacob Holmes to develop a portfolio curriculum that could fit into existing engineering courses. University of Arkansas project profile\nWe evaluated tools and chose Quarto because students could build and maintain a site without paying for a platform or relying on continued university access. We built self-paced modules and assignments to help students get started, document their work, and personalize their sites. Alyssa and I later reported on two semesters of implementation and how feedback informed revisions to the materials. 2024 ASEE Midwest paper\n\n2023 ASEE Midwest conference paper on curriculum design\nUniversity of Arkansas announcement of the inaugural grants"
   },
   {
-    "objectID": "posts/post-with-code/index.html",
-    "href": "posts/post-with-code/index.html",
-    "title": "Post With Code",
+    "objectID": "projects.html#biggadike-eportfolio-project",
+    "href": "projects.html#biggadike-eportfolio-project",
+    "title": "Projects",
     "section": "",
-    "text": "This is a post with executable code.\n\n1 + 1\n\n[1] 2"
+    "text": "Engineering students finish plenty of work worth sharing. The challenge is giving them a way to save it, explain their contribution, and show how their skills grow across courses. With support from an inaugural Biggadike Innovation Grant, I worked with Alyssa Ball and Jacob Holmes to develop a portfolio curriculum that could fit into existing engineering courses. University of Arkansas project profile\nWe evaluated tools and chose Quarto because students could build and maintain a site without paying for a platform or relying on continued university access. We built self-paced modules and assignments to help students get started, document their work, and personalize their sites. Alyssa and I later reported on two semesters of implementation and how feedback informed revisions to the materials. 2024 ASEE Midwest paper\n\n2023 ASEE Midwest conference paper on curriculum design\nUniversity of Arkansas announcement of the inaugural grants"
+  },
+  {
+    "objectID": "projects.html#responsible-ai-use-in-computing-methods",
+    "href": "projects.html#responsible-ai-use-in-computing-methods",
+    "title": "Projects",
+    "section": "Responsible AI use in Computing Methods II",
+    "text": "Responsible AI use in Computing Methods II\nI was selected for the College of Engineering’s AI Teaching Fellows Pilot to bring responsible AI use into Computing Methods for Industrial Engineers II in spring 2027. The college-wide pilot emphasizes checking AI-generated results, documenting AI use, and exercising engineering judgment. Fellows will collect evidence on student learning and AI literacy to inform their next iterations. University of Arkansas announcement"
+  },
+  {
+    "objectID": "projects.html#summer-math-bridge",
+    "href": "projects.html#summer-math-bridge",
+    "title": "Projects",
+    "section": "Summer math bridge program",
+    "text": "Summer math bridge program\nWith Aysa Galbraith, Leslie Bartsch Massey, and Heath Schluterman, I studied an accelerated summer math program for incoming engineering students. The program gave students early practice with college mathematics and an opportunity to revisit their fall placement. Our 2021 paper describes the program and examines how participants subsequently fared in mathematics and continued in engineering. First-Year Engineering Experience paper"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Brandon Crisel",
+    "section": "",
+    "text": "University of Arkansas · Industrial Engineering\n\n\nhe/him/his\nAdvanced Instructor & Undergraduate Advisor\nI teach statistics and computing to industrial engineering students. In the classroom and in advising, I help students make sense of their results, explain their decisions, and show what they can do with what they’ve learned.\n\nTeaching & advising View CV\n\n\n\n\n\n\n\nWally Cordes Chair · November 2026\n\n\n\n\n\n\n\nLearning modules and assignments that help engineering students collect work samples and explain their skills to employers.\n\n\n\nMy 2026 Wally Cordes Chair talk explored how course design and relationships can help students meet high expectations.\n\n\n\nA planned Computing Methods II pilot on evaluating AI-generated work and documenting how AI was used."
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Brandon Crisel",
+    "section": "",
+    "text": "Learning modules and assignments that help engineering students collect work samples and explain their skills to employers.\n\n\n\nMy 2026 Wally Cordes Chair talk explored how course design and relationships can help students meet high expectations.\n\n\n\nA planned Computing Methods II pilot on evaluating AI-generated work and documenting how AI was used."
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching & Advising",
+    "section": "",
+    "text": "I teach sophomore industrial engineering at the University of Arkansas, where I also advise undergraduates. My courses focus on computing and statistics, two tools students will use throughout their engineering education."
+  },
+  {
+    "objectID": "teaching.html#teaching-philosophy",
+    "href": "teaching.html#teaching-philosophy",
+    "title": "Teaching & Advising",
+    "section": "Teaching philosophy",
+    "text": "Teaching philosophy\nI want students to develop the independence to solve problems without a worked example in front of them. That takes high expectations and support students can use as they build confidence. Across computing and statistics, I ask students to frame a question, choose a method, check the result, and explain what it means. Each step gives students a way to see what they understand and decide where they need help.\nIn my November 2026 Wally Cordes Chair lecture, Raise the Bar. Build the Bridge. Care Enough to Challenge., I discussed how course design and relationships with students can make rigor and support work together. University of Arkansas lecture recap"
+  },
+  {
+    "objectID": "teaching.html#courses",
+    "href": "teaching.html#courses",
+    "title": "Teaching & Advising",
+    "section": "Courses",
+    "text": "Courses\n\nComputing Methods for Industrial Engineers I\nINEG 22104 introduces object-oriented programming through industrial engineering problems. Students practice breaking a problem into smaller parts, representing it in code, and using files and data to test their approach.\n\n\nComputing Methods for Industrial Engineers II\nINEG 22203 builds on that foundation with data structures, algorithms, and software libraries. Class activities include using Java to analyze data, formulate a scheduling problem, and build interfaces that make analytical tools easier to use. The course is also the setting for my responsible AI use pilot.\n\n\nStatistics for Industrial Engineers I\nINEG 23104 develops the statistical tools students use to draw conclusions from engineering data. Topics include estimation, hypothesis testing, regression, and designed experiments. Students practice interpreting results in the context of a decision, including what uncertainty remains.\nSee the University of Arkansas catalog for official course descriptions and prerequisites."
+  },
+  {
+    "objectID": "teaching.html#undergraduate-advising",
+    "href": "teaching.html#undergraduate-advising",
+    "title": "Teaching & Advising",
+    "section": "Undergraduate advising",
+    "text": "Undergraduate advising\nGood advising starts with the decisions a student needs to make. I help industrial engineering undergraduates plan course sequences, understand degree requirements, and think through how academic choices fit their goals. For an advising conversation, bring a draft schedule, any prerequisites or sequencing questions, and the decisions you want to leave with.\n\nIndustrial Engineering degree requirements\nEngineering One-Stop student support\nEmail Brandon Crisel"
+  },
+  {
+    "objectID": "teaching.html#first-year-engineering",
+    "href": "teaching.html#first-year-engineering",
+    "title": "Teaching & Advising",
+    "section": "First-year engineering",
+    "text": "First-year engineering\nBefore joining Industrial Engineering, I taught mathematics and first-year engineering. My introductory engineering courses included electronics, robotics, and structures. I also developed a computing theme for the First-Year Engineering Program. That work gave me experience teaching students who arrive with very different levels of confidence in math and programming. First-Year Engineering Experience paper and author biography"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this blog"
+    "text": "I’m Brandon Crisel (he/him). I’m an advanced instructor and undergraduate advisor in the Department of Industrial Engineering at the University of Arkansas in Fayetteville. I teach engineering statistics and computing, advise industrial engineering undergraduates, and mentor students who are learning to teach and do research. University of Arkansas faculty directory"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Mr. Brandon Crisel(he/him/his)",
-    "section": "",
-    "text": "About Me\n\nMr. Crisel is an Advanced Instructor and Undergraduate Advisor in the Department of Industrial Engineering at the University of Arkansas - Fayetteville. He joined the department in July 2022. He advises half of all undergraduate IE students and teaches predominantly sophomore classes, including Statistics for IE 1 and Computing Methods for IE 1 and 2. His initial engineering research focused on systems reliability, but his continued research has been in improving educational methods and practices, particularly in the STEM fields.\n\n\nHe holds an ACUE Certificate for Effective College Teaching and is responsible for the Biggadike ePortfolio Project, which enhances students’ skill visibility and career preparedness. Mr. Crisel has received multiple awards for teaching and service, including the inaugural Dean’s Non-Tenure Track Teaching Award, the Departmental Award for Teaching from FEP, and the Department Award for Service to Students from IE.\n\n\nMr. Crisel is a member of the American Society for Engineering Education, the Institute of Industrial and Systems Engineers, and Alpha Tau Omega. He is also an active FIRST volunteer."
+    "objectID": "about.html#from-mathematics-to-engineering",
+    "href": "about.html#from-mathematics-to-engineering",
+    "title": "About",
+    "section": "From mathematics to engineering",
+    "text": "From mathematics to engineering\nI began teaching at the University of Arkansas in 2009 in Mathematical Sciences. My work there included teaching introductory mathematics, helping develop online courses, and coordinating mathematics placement testing. I later taught introductory engineering in the First-Year Engineering Program and helped redesign its electronics and robotics coursework. In July 2022, I joined the Department of Industrial Engineering. First-Year Engineering Experience proceedings · 2022 College of Engineering announcement\nMy graduate work in industrial engineering focused on systems reliability. My education research now looks at how programs can support students as they enter engineering, develop technical skills, and prepare for careers. Through the Biggadike ePortfolio project, I work with students to make their skills visible using examples from their coursework. Biggadike ePortfolio project"
   },
   {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "Welcome To My Blog",
-    "section": "",
-    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+    "objectID": "about.html#working-with-students",
+    "href": "about.html#working-with-students",
+    "title": "About",
+    "section": "Working with students",
+    "text": "Working with students\nI want students to learn how to tackle difficult problems independently and feel comfortable asking for help as they develop that independence. I explored how course design and relationships can support both goals in my November 2026 Wally Cordes Chair lecture, Raise the Bar. Build the Bridge. Care Enough to Challenge. University coverage of the Cordes Chair lecture\nOutside the classroom, I advise the university’s Tabletop Gaming Club and volunteer with FIRST Robotics, where younger students encounter engineering through hands-on challenges and competition. University profile of teaching and service"
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About",
+    "section": "Contact",
+    "text": "Contact\n\nEmail me at bcrisel@uark.edu\nUniversity of Arkansas faculty directory\nConnect on LinkedIn"
   }
 ]

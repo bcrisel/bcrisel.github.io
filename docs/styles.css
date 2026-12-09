@@ -1,1 +1,332 @@
-/* css styles */
+:root {
+  --portfolio-paper: #fbf9f5;
+  --portfolio-white: #fffefa;
+  --portfolio-ink: #222326;
+  --portfolio-muted: #57545a;
+  --portfolio-rule: #ded6cc;
+  --portfolio-accent: #8a1538;
+  --portfolio-accent-dark: #64102b;
+  --portfolio-tint: #f7eff0;
+  --portfolio-serif: Georgia, "Times New Roman", serif;
+  --portfolio-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--portfolio-paper);
+  color: var(--portfolio-ink);
+  font-family: var(--portfolio-sans);
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4 {
+  color: var(--portfolio-ink);
+  font-family: var(--portfolio-serif);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+h1.title {
+  font-size: clamp(2.3rem, 5vw, 4.4rem);
+}
+
+h2 {
+  border-color: var(--portfolio-rule);
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+}
+
+a {
+  color: var(--portfolio-accent);
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  color: var(--portfolio-accent-dark);
+}
+
+:where(a, button, input):focus-visible {
+  outline: 2px solid var(--portfolio-accent);
+  outline-offset: 4px;
+}
+
+#quarto-header .navbar {
+  background: var(--portfolio-white);
+  border-bottom: 1px solid var(--portfolio-rule);
+}
+
+#quarto-header .navbar-container {
+  max-width: 1240px;
+  padding-inline: clamp(1.1rem, 3vw, 2rem);
+}
+
+#quarto-header .navbar-brand {
+  color: var(--portfolio-ink);
+  font-family: var(--portfolio-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+#quarto-header .nav-link {
+  color: var(--portfolio-muted);
+  font-size: 0.91rem;
+  font-weight: 600;
+}
+
+#quarto-header .nav-link:hover,
+#quarto-header .nav-link.active {
+  color: var(--portfolio-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.42em;
+}
+
+#quarto-header .navbar-toggler {
+  border-color: var(--portfolio-rule);
+  color: var(--portfolio-ink);
+}
+
+#quarto-search .aa-DetachedSearchButton,
+#quarto-search .aa-DetachedSearchButtonIcon {
+  color: var(--portfolio-accent);
+}
+
+#quarto-margin-sidebar #TOC .nav-link.active,
+#quarto-margin-sidebar #TOC .nav-link:hover {
+  border-left-color: var(--portfolio-accent);
+  color: var(--portfolio-accent);
+}
+
+.portfolio-home {
+  margin: 0 auto;
+  max-width: 1120px;
+  width: 100%;
+}
+
+.portfolio-hero {
+  align-items: center;
+  border-bottom: 1px solid var(--portfolio-rule);
+  display: grid;
+  gap: clamp(2rem, 7vw, 6rem);
+  grid-template-columns: minmax(0, 1fr) minmax(230px, 340px);
+  padding: clamp(3rem, 7vw, 5.7rem) 0 clamp(3rem, 7vw, 5rem);
+}
+
+.hero-affiliation {
+  color: var(--portfolio-accent);
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 750;
+  letter-spacing: 0.105em;
+  text-transform: uppercase;
+}
+
+.hero-affiliation::before {
+  background: currentColor;
+  content: "";
+  display: inline-block;
+  height: 2px;
+  margin-inline-end: 0.65rem;
+  vertical-align: 0.23em;
+  width: 1.6rem;
+}
+
+.hero-copy h1 {
+  font-size: clamp(3.05rem, 7vw, 5.8rem);
+  font-weight: 500;
+  letter-spacing: -0.07em;
+  line-height: 0.99;
+  margin: 0 0 0.3rem;
+}
+
+.hero-pronouns {
+  color: var(--portfolio-muted);
+  font-size: 0.92rem;
+}
+
+.hero-role {
+  color: var(--portfolio-ink);
+  display: block;
+  font-size: clamp(1.05rem, 2.1vw, 1.31rem);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.hero-copy p {
+  color: var(--portfolio-muted);
+  max-width: 36rem;
+}
+
+.hero-actions p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.65rem 0 0;
+}
+
+.portfolio-button {
+  align-items: center;
+  background: var(--portfolio-white);
+  border: 1px solid var(--portfolio-accent);
+  border-radius: 0.25rem;
+  color: var(--portfolio-accent);
+  display: inline-flex;
+  font-size: 0.92rem;
+  font-weight: 700;
+  min-height: 44px;
+  padding: 0.52rem 0.94rem;
+  text-decoration: none;
+}
+
+.portfolio-button:hover {
+  background: var(--portfolio-tint);
+}
+
+.portfolio-button-primary {
+  background: var(--portfolio-accent);
+  color: #fff;
+}
+
+.portfolio-button-primary:hover {
+  background: var(--portfolio-accent-dark);
+  color: #fff;
+}
+
+.hero-portrait {
+  background: var(--portfolio-tint);
+  border: 1px solid var(--portfolio-rule);
+  border-radius: 0.4rem;
+  box-shadow: 0.75rem 0.75rem 0 #eee6df;
+  justify-self: center;
+  padding: 0.65rem;
+  width: min(100%, 330px);
+}
+
+.hero-portrait :is(p, figure, .quarto-figure) {
+  margin: 0;
+}
+
+.hero-photo {
+  border-radius: 0.2rem;
+  overflow: hidden;
+}
+
+.hero-photo img {
+  aspect-ratio: 4 / 5;
+  display: block;
+  height: auto;
+  object-fit: cover;
+  object-position: 90% 100%;
+  transform: scale(1.21);
+  transform-origin: 92% 100%;
+  width: 100%;
+}
+
+.hero-photo-caption {
+  color: var(--portfolio-muted);
+  display: block;
+  font-size: 0.78rem;
+  margin: 0.5rem 0.15rem 0.05rem;
+}
+
+.portfolio-highlights {
+  padding: 2.35rem 0 3.8rem;
+}
+
+.portfolio-highlights h2 {
+  border: 0;
+  margin: 0 0 1.25rem;
+  padding: 0;
+}
+
+.highlight-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.highlight-card {
+  background: var(--portfolio-white);
+  border: 1px solid var(--portfolio-rule);
+  border-top: 3px solid var(--portfolio-accent);
+  border-radius: 0.25rem;
+  padding: 1.25rem;
+}
+
+.highlight-card h3 {
+  font-size: 1.35rem;
+  margin: 0 0 0.65rem;
+}
+
+.highlight-card h3 a {
+  color: var(--portfolio-accent);
+  text-decoration-thickness: 1px;
+}
+
+.highlight-card h3 a:hover {
+  color: var(--portfolio-accent-dark);
+}
+
+.highlight-card p {
+  color: var(--portfolio-muted);
+  font-size: 0.94rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.nav-footer {
+  background: var(--portfolio-white);
+  border-top: 1px solid var(--portfolio-rule);
+  color: var(--portfolio-muted);
+  padding: 1.25rem clamp(1rem, 3vw, 2rem);
+}
+
+.nav-footer a {
+  color: var(--portfolio-accent);
+}
+
+@media (max-width: 767.98px) {
+  .portfolio-hero {
+    gap: 2rem;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 2rem 0 2.5rem;
+  }
+
+  .hero-portrait {
+    justify-self: start;
+    width: min(100%, 285px);
+  }
+
+  .highlight-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .nav-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .nav-footer :is(.nav-footer-left, .nav-footer-right) {
+    margin: 0;
+    text-align: left;
+  }
+
+  .nav-footer-center {
+    display: none;
+  }
+}
+
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  #quarto-header, #quarto-margin-sidebar, .nav-footer {
+    display: none;
+  }
+
+  h2, h3, h4 {
+    break-after: avoid;
+  }
+}

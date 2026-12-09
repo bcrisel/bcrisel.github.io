@@ -1,21 +1,61 @@
 ---
-title: "Mr. Brandon Crisel<br>(he/him/his)"
-subtitle: "BS: Math (2006)<br>MS: Math and Statics (2008)<br>MS: Industrial Engineering (2021)"
-image: bcrisel.jpg
-about:
-  template: trestles
-  links:
-    - text: "{{< iconify pajamas profile width=50px height=50px >}}"
-      href: https://engineering.uark.edu/industrial-engineering/faculty/uid/bcrisel/name/Brandon+L+Crisel/
-    - text: "{{< iconify iconoir linkedin width=50px height=50px >}}"
-      href: https://www.linkedin.com/in/brandon-crisel-43ab7552/
+pagetitle: Brandon Crisel
+description: Advanced Instructor and Undergraduate Advisor in Industrial Engineering at the University of Arkansas.
+image: cordes-chair.jpg
+image-alt: Brandon Crisel holding the Cordes Chair award beside the Wally Cordes Chair
+title-block-style: none
+page-layout: full
 ---
 
-### About Me
+::: {.portfolio-home}
+::: {.portfolio-hero}
+::: {.hero-copy}
+[University of Arkansas · Industrial Engineering]{.hero-affiliation}
 
-#### Mr. Crisel is an Advanced Instructor and Undergraduate Advisor in the Department of Industrial Engineering at the University of Arkansas - Fayetteville.  He joined the department in July 2022. He advises half of all undergraduate IE students and teaches predominantly sophomore classes, including Statistics for IE 1 and Computing Methods for IE 1 and 2. His initial engineering research focused on systems reliability, but his continued research has been in improving educational methods and practices, particularly in the STEM fields.  
+# Brandon Crisel {.hero-title}
 
-#### He holds an ACUE Certificate for Effective College Teaching and is responsible for the Biggadike ePortfolio Project, which enhances students' skill visibility and career preparedness. Mr. Crisel has received multiple awards for teaching and service, including the inaugural Dean’s Non-Tenure Track Teaching Award, the Departmental Award for Teaching from FEP, and the Department Award for Service to Students from IE.
+[he/him/his]{.hero-pronouns}
 
-#### Mr. Crisel is a member of the American Society for Engineering Education, the Institute of Industrial and Systems Engineers, and Alpha Tau Omega. He is also an active FIRST volunteer.
- 
+[Advanced Instructor & Undergraduate Advisor]{.hero-role}
+
+I teach statistics and computing to industrial engineering students. In the classroom and in advising, I help students make sense of their results, explain their decisions, and show what they can do with what they’ve learned.
+
+::: {.hero-actions}
+[Teaching & advising](teaching.qmd){.portfolio-button .portfolio-button-primary}
+[View CV](CV.qmd){.portfolio-button}
+:::
+:::
+
+::: {.hero-portrait}
+::: {.hero-photo}
+![](cordes-chair.jpg){fig-alt="Brandon Crisel holding the Cordes Chair award beside the Wally Cordes Chair" .no-lightbox}
+:::
+
+[Wally Cordes Chair · November 2026]{.hero-photo-caption}
+:::
+:::
+
+::: {.portfolio-highlights}
+## Selected work
+
+::: {.highlight-grid}
+::: {.highlight-card}
+### [Biggadike ePortfolio Project](projects.qmd#biggadike-eportfolio-project)
+
+Learning modules and assignments that help engineering students collect work samples and explain their skills to employers.
+:::
+
+::: {.highlight-card}
+### [Rigor and support in teaching](teaching.qmd#teaching-philosophy)
+
+My 2026 Wally Cordes Chair talk explored how course design and relationships can help students meet high expectations.
+:::
+
+::: {.highlight-card}
+### [Responsible AI use](projects.qmd#responsible-ai-use-in-computing-methods)
+
+A planned Computing Methods II pilot on evaluating AI-generated work and documenting how AI was used.
+:::
+:::
+:::
+:::

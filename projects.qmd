@@ -1,12 +1,22 @@
 ---
 title: "Projects"
-listing:
-  contents: posts
-  sort: "date"
-  type: default
-  categories: true
-  sort-ui: false
-  filter-ui: false
-page-layout: full
-title-block-banner: true
+description: "Engineering education projects on student portfolios, responsible AI use, and the transition to college mathematics."
+toc: true
 ---
+
+## Biggadike ePortfolio Project {#biggadike-eportfolio-project}
+
+Engineering students finish plenty of work worth sharing. The challenge is giving them a way to save it, explain their contribution, and show how their skills grow across courses. With support from an inaugural Biggadike Innovation Grant, I worked with Alyssa Ball and Jacob Holmes to develop a portfolio curriculum that could fit into existing engineering courses. [University of Arkansas project profile](https://news.uark.edu/articles/66776/empowering-engineering-students-the-impact-of-eportfolios-and-the-biggadike-innovation-grant)
+
+We evaluated tools and chose Quarto because students could build and maintain a site without paying for a platform or relying on continued university access. We built self-paced modules and assignments to help students get started, document their work, and personalize their sites. Alyssa and I later reported on two semesters of implementation and how feedback informed revisions to the materials. [2024 ASEE Midwest paper](https://peer.asee.org/49341)
+
+- [2023 ASEE Midwest conference paper on curriculum design](https://peer.asee.org/developing-and-implementing-eportfolio-coursework-to-leverage-engineering-students-skillsets-for-improved-career-development.pdf)
+- [University of Arkansas announcement of the inaugural grants](https://news.uark.edu/articles/62975/college-of-engineering-awards-inaugural-group-of-grants-in-its-big-program)
+
+## Responsible AI use in Computing Methods II {#responsible-ai-use-in-computing-methods}
+
+I was selected for the College of Engineering’s AI Teaching Fellows Pilot to bring responsible AI use into Computing Methods for Industrial Engineers II in spring 2027. The college-wide pilot emphasizes checking AI-generated results, documenting AI use, and exercising engineering judgment. Fellows will collect evidence on student learning and AI literacy to inform their next iterations. [University of Arkansas announcement](https://news.uark.edu/articles/83278/engineering-faculty-put-ai-to-the-test-in-the-classroom)
+
+## Summer math bridge program {#summer-math-bridge}
+
+With Aysa Galbraith, Leslie Bartsch Massey, and Heath Schluterman, I studied an accelerated summer math program for incoming engineering students. The program gave students early practice with college mathematics and an opportunity to revisit their fall placement. Our 2021 paper describes the program and examines how participants subsequently fared in mathematics and continued in engineering. [First-Year Engineering Experience paper](https://peer.asee.org/preparing-engineering-students-for-the-fall-semester-through-a-summer-math-bridge-program)
